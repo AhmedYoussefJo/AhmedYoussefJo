@@ -6,7 +6,7 @@
   <a href="https://ahmedyousef-ml.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/ahmed-yousef-bakry"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"></a>
   <a href="mailto:ahmedjoo2003@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=34d399" alt="Email"></a>
-  <a href="./Ahmed_Yousef_Bakry_CV.pdf"><img src="https://img.shields.io/badge/CV-0d1117?style=for-the-badge&logo=googledrive&logoColor=c084fc" alt="CV"></a>
+  <a href="https://drive.google.com/file/d/1EUNmmAf_FCXYlVXYiF3xB-KIFbxz1WwQ/view?usp=drivesdk"><img src="https://img.shields.io/badge/CV-0d1117?style=for-the-badge&logo=googledrive&logoColor=c084fc" alt="CV"></a>
 </p>
 
 <br>
